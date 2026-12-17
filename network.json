@@ -1,0 +1,101 @@
+{
+  "network": "Stable Studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js 2.2.1",
+  "source_sha256": "2436e8036922c5cf75936df712a73802727edc121c50a997593804a8087c6161",
+  "contract": "0x800d124f45A7dc2A7D895C93A40926fF9fdfa46D",
+  "sender": "0x974dEb123b5Dd049eA01DC97a1B121283E009654",
+  "deploy": {
+    "hash": "0x54423b04933d876f9105d410086c54c5c5c0bea6f26e87ddf10821b538b90d5e",
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "txExecutionResultName": "FINISHED_WITH_RETURN",
+    "leader_only": false,
+    "execution_result": "SUCCESS",
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "fee_value": "100000000000010352",
+    "user_value": 0
+  },
+  "write": {
+    "hash": "0x824e1bcb23a7e389115acc293f6a4005f7945033e48dce3c152865b0c2b73b93",
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "txExecutionResultName": "FINISHED_WITH_RETURN",
+    "leader_only": false,
+    "execution_result": "SUCCESS",
+    "votes": {
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "fee_value": "100000000000010352",
+    "user_value": 0
+  },
+  "readback": {
+    "method": "get",
+    "args": [
+      "0x974dEb123b5Dd049eA01DC97a1B121283E009654",
+      "demo1"
+    ],
+    "decoded": {
+      "input": {
+        "gap": 0,
+        "roles": [
+          "Ada",
+          "Bo",
+          "Cy"
+        ],
+        "scenes": [
+          "Ada and Bo enter together.",
+          "Bo joins Cy on stage. Ada is absent.",
+          "Ada stands beside Cy."
+        ]
+      },
+      "result": {
+        "actors": 3,
+        "cast": {
+          "Ada": 1,
+          "Bo": 2,
+          "Cy": 3
+        },
+        "conflicts": {
+          "Ada": [
+            "Bo",
+            "Cy"
+          ],
+          "Bo": [
+            "Ada",
+            "Cy"
+          ],
+          "Cy": [
+            "Ada",
+            "Bo"
+          ]
+        }
+      },
+      "rows": [
+        [
+          "Ada",
+          "Bo"
+        ],
+        [
+          "Bo",
+          "Cy"
+        ],
+        [
+          "Ada",
+          "Cy"
+        ]
+      ]
+    }
+  }
+}

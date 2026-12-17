@@ -46,3 +46,11 @@ Two earlier deployment attempts on Stable Studionet (61999) using genlayer-js 1.
 
 - 0xab678b30c8095c715e268a9d9803ef845c4b1b4c6042f32740532a2b4fa1d85e
 - 0xe7f45713ee3f46d938d006c85e416a0de05cb7ac7977f817e4b988568f65fe6a
+
+## Stable Studionet (61999)
+
+[Contract 0x800d124f45A7dc2A7D895C93A40926fF9fdfa46D](https://explorer-studio.genlayer.com/address/0x800d124f45A7dc2A7D895C93A40926fF9fdfa46D) · [Deployment](https://explorer-studio.genlayer.com/tx/0x54423b04933d876f9105d410086c54c5c5c0bea6f26e87ddf10821b538b90d5e) · [Example write](https://explorer-studio.genlayer.com/tx/0x824e1bcb23a7e389115acc293f6a4005f7945033e48dce3c152865b0c2b73b93)
+
+Both transactions finalized with SUCCESS and MAJORITY_AGREE. The [network record](network.json) includes individual votes, the SHA-256 digest of the deployed source and the decoded response. Idle entries do not count as agreement.
+
+To reproduce the read in Studio, call `get("0x974dEb123b5Dd049eA01DC97a1B121283E009654", "demo1")`. Compare the parsed JSON with `readback.decoded`. This is a public example. Use a different sender or a fresh reference to run another case.
